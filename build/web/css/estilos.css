@@ -1,0 +1,218 @@
+/* ------------------------------------------------------------
+   RESET Y CONFIGURACIÓN GENERAL
+-------------------------------------------------------------*/
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    background: linear-gradient(135deg, #d7eaff 0%, #eaf0ff 100%);
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    padding: 40px 0;
+    color: #1d2b53;
+}
+
+/* Contenedor global centrado */
+.container-global {
+    width: 100%;
+    max-width: 1100px;
+    margin: auto;
+    display: flex;
+    justify-content: center;
+}
+
+/* ------------------------------------------------------------
+   TARJETAS (FORO STYLE)
+-------------------------------------------------------------*/
+.card-global,
+.card {
+    background: #ffffff;
+    padding: 30px;
+    border-radius: 18px;
+    width: 100%;
+    max-width: 850px;
+    box-shadow: 0 0 20px rgba(0,0,0,0.08), 0 6px 15px rgba(0,0,0,0.06);
+    margin-bottom: 25px;
+    border: 2px solid #d4e4ff;
+    animation: floatCard 0.5s ease-out;
+}
+
+@keyframes floatCard {
+    from { opacity: 0; transform: translateY(20px); }
+    to   { opacity: 1; transform: translateY(0); }
+}
+
+.card:hover {
+    transform: translateY(-4px);
+    transition: 0.2s ease;
+    box-shadow: 0 0 35px rgba(0,0,0,0.10);
+}
+
+/* ------------------------------------------------------------
+   TÍTULOS
+-------------------------------------------------------------*/
+h1, h2, h3 {
+    text-align: center;
+    margin-bottom: 20px;
+    color: #123b8b;
+    font-weight: 700;
+}
+
+h1 {
+    font-size: 2.2rem;
+}
+h2 {
+    font-size: 1.7rem;
+}
+
+/* ------------------------------------------------------------
+   FORMULARIOS
+-------------------------------------------------------------*/
+form {
+    width: 100%;
+}
+
+label {
+    font-weight: bold;
+    color: #0a2c6b;
+    margin-bottom: 6px;
+    display: block;
+}
+
+input[type="text"],
+input[type="password"],
+textarea,
+select {
+    width: 100%;
+    padding: 12px;
+    border: 2px solid #bcd4ff;
+    border-radius: 10px;
+    outline: none;
+    margin-bottom: 20px;
+    font-size: 1rem;
+    background: #f7faff;
+    transition: all 0.3s ease;
+}
+
+textarea {
+    resize: vertical;
+    min-height: 120px;
+}
+
+input:focus,
+textarea:focus,
+select:focus {
+    border-color: #5a8fff;
+    background: white;
+    box-shadow: 0 0 0 3px #d6e5ff;
+}
+
+/* ------------------------------------------------------------
+   BOTONES ESTILO FORO
+-------------------------------------------------------------*/
+.btn, button, input[type="submit"] {
+    padding: 12px 22px;
+    border-radius: 10px;
+    background: #2f6bff;
+    color: white;
+    border: none;
+    font-size: 1rem;
+    font-weight: bold;
+    cursor: pointer;
+    display: inline-block;
+    text-decoration: none;
+    transition: 0.3s ease;
+    margin-top: 10px;
+}
+
+.btn:hover,
+button:hover,
+input[type="submit"]:hover {
+    background: #1f4fcc;
+    transform: translateY(-2px);
+}
+
+/* ------------------------------------------------------------
+   LISTADO DE NOTICIAS / GUÍAS (TARJETAS)
+-------------------------------------------------------------*/
+.card-content {
+    background: #f2f6ff;
+    padding: 20px;
+    border-radius: 12px;
+    margin-bottom: 15px;
+    border: 1.5px solid #d4e3ff;
+}
+
+.card-content h3 {
+    color: #0e2f73;
+}
+
+.card-content p {
+    font-size: 0.95rem;
+    margin-top: 8px;
+    color: #2b4162;
+}
+
+/* Imagen dentro de tarjeta */
+.card-content img {
+    width: 100%;
+    border-radius: 12px;
+    margin-bottom: 12px;
+}
+
+/* ------------------------------------------------------------
+   NAV BAR (SI TIENES UNA)
+-------------------------------------------------------------*/
+.navbar {
+    width: 100%;
+    max-width: 1100px;
+    padding: 18px 20px;
+    margin-bottom: 25px;
+    background: #ffffff;
+    border-radius: 12px;
+    box-shadow: 0 3px 12px rgba(0,0,0,0.07);
+    border: 2px solid #d4e3ff;
+    display: flex;
+    justify-content: space-between;
+}
+
+.navbar a {
+    font-weight: 600;
+    color: #1d2b53;
+    text-decoration: none;
+    padding: 10px 16px;
+}
+
+.navbar a:hover {
+    background: #dbe8ff;
+    border-radius: 8px;
+}
+
+/* ------------------------------------------------------------
+   MENSAJES
+-------------------------------------------------------------*/
+.msg-error {
+    background: #ffe0e0;
+    border-left: 5px solid #ff5d5d;
+    padding: 12px;
+    margin-bottom: 15px;
+    border-radius: 10px;
+    color: #9b1c1c;
+    font-weight: bold;
+}
+
+.msg-ok {
+    background: #e0ffe6;
+    border-left: 5px solid #3ac96e;
+    padding: 12px;
+    margin-bottom: 15px;
+    border-radius: 10px;
+    color: #14682d;
+    font-weight: bold;
+}
